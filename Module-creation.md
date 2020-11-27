@@ -12,10 +12,19 @@ def get_initial_list():
     return []
 ```
 ## handle_entry(value)
-In this function, in this function you process the entered value ( in the value variable ). And return new list.
+In this function, in this function you process the entered value ( in the value `variable` ). And return new list.
 For example:
 ```
 def handle_entry(value):
     new_output = value*2
     return new_output
+```
+## handle_click(selected)
+In this function, the selected list item is processed, when you click.
+You get the value of the selected field, in a variable `selected`.
+But in this function, you must return a boolean value, what does it mean to close the window after clicking, or not.
+For example:
+```
+def handle_click(selected):
+    return False
 ```
