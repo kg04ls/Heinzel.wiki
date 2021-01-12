@@ -22,9 +22,17 @@ def handle_entry(value):
 ## handle_click(selected)
 In this function, the selected list item is processed, when you click.
 You get the value of the selected field, in a variable `selected`.
-But in this function, you must return a boolean value, what does it mean to close the window after clicking, or not.
 For example:
 ```
 def handle_click(selected):
-    return False
+    subprocess.Popen([selected])
+```
+
+## close_window()
+In this function you you choose whether to close the program after click.
+You should return boolean value 
+For example:
+```
+def close_window():
+    return False 
 ```
