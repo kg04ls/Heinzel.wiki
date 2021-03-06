@@ -12,7 +12,7 @@ def get_initial_list():
     return []
 ```
 ## handle_entry(value)
-In this function, in this function you process the entered value ( in the value `variable` ). And return new list.
+In this function you process the entered value ( in the value `variable` ). And return new list.
 For example:
 ```
 def handle_entry(value):
